@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: theme(colors.brand.orange);
+  --fg: theme(colors.brand.white);
+  --accent: theme(colors.brand.blue);
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply text-slate-900 antialiased;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 25%, #dee2e6 50%, #ced4da 75%, #adb5bd 100%);
+  background-size: 200% 200%;
+  animation: microsoftGradient 20s ease-in-out infinite;
+  min-height: 100vh;
+}
+
+@keyframes microsoftGradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.container-responsive {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
